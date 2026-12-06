@@ -1,0 +1,27 @@
+{
+  "name": "setu",
+  "version": "1.0.0",
+  "description": "Setu — A multimodal AI bridge converting messy real-world inputs into structured, verified, life-saving actions using the Google Gemini API.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "gemini",
+    "emergency",
+    "triage",
+    "accessibility",
+    "multimodal",
+    "healthcare",
+    "india"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
